@@ -128,9 +128,7 @@
     <!-- Row 8: TERMINAL PROMPT -->
     <g transform="translate(0, 192)">
       <rect x="-5" y="-14" width="685" height="24" rx="4" fill="#00000088" stroke="#00ff4122" stroke-width="1" />
-      <text x="5" y="2" fill="#8b949e" font-size="11">madhukumar@vvce-node:~$</text>
-      <text x="175" y="2" fill="#00ff41" font-size="11" font-weight="bold">sysctl -w kernel.optimization=SURGICAL_MAX</text>
-      <text x="480" y="2" fill="#00ff41" font-size="13" class="term-cursor">█</text>
+      <text x="8" y="2" font-size="11"><tspan fill="#8b949e">madhukumar@vvce-node:~$</tspan>  <tspan fill="#00ff41" font-weight="bold">sysctl -w kernel.optimization=SURGICAL_MAX</tspan> <tspan fill="#00ff41" class="term-cursor">&#x2588;</tspan></text>
     </g>
   </g>
 </svg>

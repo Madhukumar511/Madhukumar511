@@ -42,7 +42,7 @@
         <strong>B.E. in Artificial Intelligence &amp; Machine Learning (AIML)</strong><br />
         <em>Vidyavardhaka College of Engineering (VVCE), Mysuru</em>
       </p>
-      <p>Specializing in high-performance neural compute, real-time edge inferencing pipelines, and distributed software systems.</p>
+      <p>Focusing on high-performance neural compute, real-time edge inference pipelines, and distributed software systems.</p>
       <p>
         <code>AIML @ VVCE</code> &bull; <code>Mysuru, India</code> &bull; <code>Undergrad Researcher</code>
       </p>
@@ -53,7 +53,7 @@
         <strong><em>"Zero redundant tokens. Physical Joules matter. Surgical code."</em></strong><br />
         <em>High-Throughput Systems Engineering</em>
       </p>
-      <p>Relentless elimination of architectural bloat, favoring native standard libraries over heavy dependencies, and measuring real physical Joules.</p>
+      <p>Eliminating architectural bloat, favoring native standard libraries over heavy dependencies, and profiling real physical Joules.</p>
       <p>
         <code>Zero-Watt Cache</code> &bull; <code>&lt; 5ms Latency</code> &bull; <code>Surgical Code</code>
       </p>
@@ -64,31 +64,9 @@
       🗣️ <strong>Languages</strong>: English <em>(Fluent)</em> &bull; Kannada / ಕನ್ನಡ <em>(Native)</em> &bull; Hindi <em>(Working)</em> &bull; German &amp; Japanese <em>(Learning)</em>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔬 Green AI &amp; Planetary Remote Sensing</h4>
-      <p>
-        ⚡ <a href="https://github.com/Madhukumar511/ZEROTRACE-AI"><strong>Zerotrace AI</strong></a>: High-throughput gateway delivering sub-5ms semantic vector caching &amp; physical Joules telemetry (RAPL/NVML).
-      </p>
-      <p>
-        🛰️ <a href="https://github.com/Madhukumar511/AquaIntel"><strong>AquaIntel</strong></a>: Autonomous marine debris &amp; algal bloom detection utilizing ASTER L1T 8-band multispectral satellite imagery.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛡️ Defensive Cyber &amp; Algorithmic Markets</h4>
-      <p>
-        🛡️ <strong>Defensive Cybersecurity &amp; AppSec</strong>: Threat reconnaissance, vulnerability audits, perimeter hardening, and defensive cryptography.
-      </p>
-      <p>
-        📈 <a href="https://github.com/Madhukumar511/MarketXpert"><strong>MarketXpert</strong></a>: Algorithmic equity forecasting models engineered with bidirectional LSTM networks and ARIMA time-series analysis.
-      </p>
-    </td>
-  </tr>
 </table>
 
-<p align="center">
-  <img src="./scanline.svg" width="100%" alt="Laser Scanline" />
-</p>
+---
 
 ### 🎯 Active Learning & Research Trajectories
 
@@ -119,14 +97,12 @@
     <td width="50%" valign="top">
       <h4>⛓️ 04 // Crypto &amp; Web3 Ecosystems</h4>
       <p>Decentralized P2P networking, distributed consensus algorithms, cryptographic proofs, and smart contracts.</p>
-      <code>Blockchain</code> &bull; <code>Distributed Systems</code> &bull; <code>P2P</code> &bull; <code>Smart Contracts</code>
+      <code>Blockchain</code> &bull; <code>P2P</code> &bull; <code>Consensus</code> &bull; <code>Contracts</code>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="./scanline.svg" width="100%" alt="Laser Scanline" />
-</p>
+---
 
 ### 🚀 Selected Systems & Built Prototypes
 
@@ -155,7 +131,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Madhukumar511/SmartCounterPro">SmartCounter Pro</a></h3>
+      <h3>🛒 SmartCounter Pro <sup><code>Local</code></sup></h3>
       <p><strong>Autonomous Checkout &amp; Anti-Theft Scale</strong></p>
       <p>Retail checkout station with a 24-bit strain-gauge load cell, dynamic weight tolerance math, Three.js 3D digital twin, and Android Jetpack Compose scanner.</p>
       <p>
@@ -183,16 +159,19 @@
 
 ### 🛠️ Tech Arsenal
 
-<!-- Animated 3D Orbiting Tech Universe -->
+<!-- Clean 4-Pillar Tech Stack Architecture -->
 <p align="center">
-  <img src="./orbit.svg" width="100%" alt="3D Orbiting Tech Stack" />
+  <img src="./orbit.svg" width="100%" alt="Tech Arsenal Architecture" />
 </p>
 
 <div align="center">
+  <sub><strong>Languages</strong></sub><br />
   <img src="https://skillicons.dev/icons?i=python,c,cpp,rust,kotlin,javascript,typescript&theme=dark" alt="Languages" />
-  <br />
+  <br /><br />
+  <sub><strong>AI &amp; Frameworks</strong></sub><br />
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,react,nextjs,nodejs&theme=dark" alt="Frameworks" />
-  <br />
+  <br /><br />
+  <sub><strong>Data &amp; Tooling</strong></sub><br />
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,vscode,postman&theme=dark" alt="Tools" />
 </div>
 
@@ -211,7 +190,7 @@
   </picture>
 </p>
 
-<!-- Matrix Telemetry Deck: Side-by-Side Streak & Custom Cyber HUD -->
+<!-- Balanced Side-by-Side Streak & Active Build Profile -->
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
@@ -220,17 +199,10 @@
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="./telemetry.svg" width="100%" alt="Cyber Telemetry HUD" />
+      <img src="./telemetry.svg" width="100%" alt="Active Build Profile" />
     </td>
   </tr>
 </table>
-
-<!-- Matrix Activity Frequency Graph -->
-<p align="center">
-  <a href="https://github.com/Madhukumar511">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Madhukumar511&custom_title=ACTIVITY%20FREQUENCY%20TELEMETRY&bg_color=0d1117&color=00ff41&line=00ff41&point=00ff41&area=true&area_color=00ff41&hide_border=true&radius=8" width="100%" alt="Activity Graph" />
-  </a>
-</p>
 
 <p align="center">
   <img src="./scanline.svg" width="100%" alt="Laser Scanline" />
@@ -238,9 +210,9 @@
 
 ### 📡 Neural Dispatch // System Uplink
 
-<!-- Animated Cyberpunk Spectrum & Radar Uplink Terminal -->
+<!-- Clean Minimal System Uplink Banner -->
 <p align="center">
-  <img src="./uplink.svg" width="100%" alt="Neural Dispatch Terminal" />
+  <img src="./uplink.svg" width="100%" alt="System Uplink Banner" />
 </p>
 
 <!-- Interactive Secure Communication Channels -->
@@ -268,9 +240,7 @@
 curl -sL https://raw.githubusercontent.com/Madhukumar511/Madhukumar511/main/card.sh | bash
 ```
 
-<p align="center">
-  <img src="./scanline.svg" width="100%" alt="Laser Scanline" />
-</p>
+---
 
 <div align="center">
   <sub>⚡ Engineered with Surgical Precision &bull; Madhukumar V &bull; AIML @ VVCE Mysuru ⚡</sub>
